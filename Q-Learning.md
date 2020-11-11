@@ -25,3 +25,7 @@ In summary, the Bellman Equation is the key to reinforcement learning. It determ
 ### Deep Q-Learning
 
 Deep Q-learning uses a deep neural network (deep q-network) to estimate the optimal Q-value function. It inputs the states and outputs the estimated Q-values for each possible action from that state. When working with the Atari Games, the state is represented by the game pixels. 
+
+### Resources
+* [Foundations of Q-Learning](https://www.youtube.com/watch?v=__t2XRxXGxI)
+* [Deep Q-Learning](https://www.youtube.com/watch?v=wrBUkpiRvCA)
